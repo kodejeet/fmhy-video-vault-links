@@ -29,7 +29,7 @@ Every channel export has been parsed, categorised by its channel/topic, de-dupli
 | Exclusive Area — Exclusive Content | 2032 | 2122 | [exclusive-area/exclusive-content.md](exclusive-area/exclusive-content.md) |
 | Exclusive Area — OSTDB | 128 | 130 | [exclusive-area/ostdb.md](exclusive-area/ostdb.md) |
 | Exclusive Area — RetroFlix | 678 | 679 | [exclusive-area/retroflix.md](exclusive-area/retroflix.md) |
-| Information — Beginner Guides | 16 | 16 | [information/beginner-guides.md](information/beginner-guides.md) |
+| Information — Beginner Guides | 1 | 16 | [information/beginner-guides.md](information/beginner-guides.md) |
 | Projects — Vocals Switch Collection | 1 | 1 | [projects/vocals-switch-collection.md](projects/vocals-switch-collection.md) |
 
 ## Notes
