@@ -6,8 +6,17 @@
 
 A flat, searchable copy of every site linked from the **Video Vault** page. Each entry keeps the source page's category, subcategory, and short description. The page is a third-party index of streaming, anime, sports, download, and tracking sites; availability and safety can change, so verify a site before using it.
 
+## Additional Archives
+
+- **Vilibazmio Film Archive** — 1,766 Archive.org film downloads (with director, year, file size, and subtitle availability), categorised by decade. Source spreadsheet compiled by **[vilibazmio](https://x.com/vilibazmiooo)** on X.
+  - Markdown: [`vilibazmio/FILMS.md`](vilibazmio/FILMS.md)
+  - Original file: [`vilibazmio/vilibazmio_archive.xlsx`](vilibazmio/vilibazmio_archive.xlsx)
+- **The Megadrive Discord Archive** — 31,277 entries / 33,789 links across 22 categories (Anime, Movies & TV, Cartoons, Books, Audiobooks, Comics, Manga, Music, Games, Software, Video/Courses, Community Releases, Early Access, Exclusive Area, and more), extracted from The Megadrive Discord channel exports. Full credit to the **The Megadrive** Discord staff, contributors, and community.
+  - Index: [`megadrive/README.md`](megadrive/README.md)
+
 ## Contents
 
+- [Additional Archives](#additional-archives)
 - [Streaming Sites (52)](#streaming-sites)
 - [Specialty Streaming (27)](#specialty-streaming)
 - [Live TV / Sports (25)](#live-tv-sports)
@@ -359,10 +368,13 @@ A flat, searchable copy of every site linked from the **Video Vault** page. Each
 ## Credits
 
 - Source page: [STREAM VAULT — Curated Movies, TV, Anime & Live Sports Index](https://fmhy-video-vault.vercel.app/)
+- Film archive spreadsheet (Archive.org films): [vilibazmio](https://x.com/vilibazmiooo) on X
+- The Megadrive Discord archive: The Megadrive Discord staff, contributors, and community
 
 ## Notes
 
-- 183 entries, 179 unique URLs (four URLs are listed twice, under different categories or subcategories).
+- Original FMHY Video Vault section: 183 entries, 179 unique URLs (four URLs are listed twice, under different categories or subcategories).
+- Additional archives: 1,766 Vilibazmio Archive.org film entries and 31,277 Megadrive entries (33,789 links, including 16 beginner-guide links).
 - Descriptions are taken verbatim from the source page; separators such as `/` mark individual tags or features.
 - The source page marks 172 of the 183 entries as "starred".
 - This archive does not host or endorse any of the linked sites. Follow your local laws and use appropriate caution with third-party streaming/download sites.
